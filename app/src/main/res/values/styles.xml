@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RumoTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/rumo_deep</item>
+        <item name="android:colorPrimaryDark">@color/rumo_deep</item>
+        <item name="android:colorAccent">@color/rumo_coral</item>
+        <item name="android:windowBackground">@color/rumo_bg</item>
+        <item name="android:statusBarColor">@color/rumo_deep</item>
+        <item name="android:navigationBarColor">@color/rumo_deep</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <color name="rumo_deep">#0F3D3E</color>
+    <color name="rumo_bg">#F7FAF9</color>
+    <color name="rumo_coral">#FF6243</color>
+</resources>
